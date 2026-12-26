@@ -333,7 +333,7 @@ public class Gui {
         scroll.getViewport().setOpaque(false);
 
         JLabel disclaimer = new JLabel(
-            "<html><body style='width:196px'>" +
+            "<html><body style='width:160px'>" +
                 t("disclaimer") +
                 "</body></html>"
         );
