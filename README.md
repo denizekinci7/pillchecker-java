@@ -1,6 +1,8 @@
 # PillChecker
+
+> Archived: this project is no longer maintained.
 > **For learning only. Not medical advice.** It can miss serious interactions, and "no match" does not mean a combination is safe. Ask a pharmacist or doctor.
-![PillChecker showing a warfarin and ibuprofen check](docs/screenshot.png)
+> ![PillChecker showing a warfarin and ibuprofen check](docs/screenshot.png)
 
 A Java desktop and command-line app that looks for drug interaction warnings in US drug labels.
 
