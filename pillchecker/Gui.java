@@ -285,8 +285,10 @@ public class Gui {
         List<String> codes = List.of("GB", "TR", "RU");
         int active = Math.max(0, codes.indexOf(region));
         System.setProperty("pill.region", codes.get(active));
-        return segmentedBar(List.of("UK", "Türkiye", "Россия"), active, idx ->
-            setRegion(codes.get(idx))
+        return segmentedBar(
+            List.of("US & UK", "Türkiye", "Россия"),
+            active,
+            idx -> setRegion(codes.get(idx))
         );
     }
 
@@ -367,7 +369,6 @@ public class Gui {
         controls.setOpaque(false);
         controls.add(buildLanguageSegment());
         controls.add(buildRegionSegment());
-        controls.add(buildAppearanceSegment());
 
         quotesToggle.setFont(font(12, Font.BOLD));
         quotesToggle.setFocusPainted(false);
@@ -375,10 +376,18 @@ public class Gui {
         quotesToggle.setMargin(new Insets(6, 12, 6, 12));
         quotesToggle.addActionListener(e -> renderAlerts());
         interactiveControls.add(quotesToggle);
-        controls.add(quotesToggle);
 
         header.add(statusCol, BorderLayout.WEST);
-        header.add(controls, BorderLayout.SOUTH);
+        JPanel secondRow = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 0));
+        secondRow.setOpaque(false);
+        secondRow.add(buildAppearanceSegment());
+        secondRow.add(quotesToggle);
+
+        JPanel rows = new JPanel(new GridLayout(2, 1, 0, 6));
+        rows.setOpaque(false);
+        rows.add(controls);
+        rows.add(secondRow);
+        header.add(rows, BorderLayout.SOUTH);
 
         resultsStream.setLayout(new BoxLayout(resultsStream, BoxLayout.Y_AXIS));
         resultsStream.setOpaque(false);
