@@ -1,4 +1,5 @@
 # PillChecker
+> **For learning only. Not medical advice.** It can miss serious interactions, and "no match" does not mean a combination is safe. Ask a pharmacist or doctor.
 
 A Java desktop and command-line app that looks for drug interaction warnings in US drug labels.
 
@@ -14,6 +15,7 @@ A Java desktop and command-line app that looks for drug interaction warnings in 
 
 ## Run
 
+On macOS or Linux you can also start the app with `./run.sh`.
 Requires JDK 21 or newer and an internet connection for new lookups. From the project folder:
 
 ```bash
@@ -35,6 +37,9 @@ java -cp out pillchecker.Main warfarin ibuprofen
 - Severity is estimated from label sections and a few built-in rules. It is not a clinical rating.
 - Doses, age, pregnancy and medical conditions are not considered.
 - The local brand list is very small.
+- Turkish and Russian translations are partial and have not been reviewed by a specialist. Label quotes are in English.
+- There are no Russian brand names yet.
+- Built-in high-risk rules cover only a few combinations.
 
 ## Privacy
 
