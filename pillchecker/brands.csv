@@ -1,0 +1,6 @@
+# region,brand,ingredient,source (add only names checked against an official leaflet)
+# Single-ingredient products only. Regions: GB, TR, RU
+GB,calpol infant,paracetamol,https://www.medicines.org.uk/emc/medicine/21907
+TR,parol,paracetamol,https://titck.gov.tr
+TR,panadol,paracetamol,https://titck.gov.tr
+TR,coraspin,aspirin,https://www.medikalakademi.com.tr/wp-content/uploads/2021/09/coraspin-100mg-asetilsalisilik-asit-recete.pdf

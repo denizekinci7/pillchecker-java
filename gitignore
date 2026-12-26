@@ -1,0 +1,11 @@
+out/
+out-test/
+*.class
+*.bin
+*.bak
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+ui.properties
+medications.txt
