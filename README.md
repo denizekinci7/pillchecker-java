@@ -40,6 +40,10 @@ java -cp out pillchecker.Main warfarin ibuprofen
 
 The saved medication list and label cache are stored unencrypted in `~/.pillchecker`. Drug names are sent to openFDA and the US National Library of Medicine for lookups.
 
+## AI assistance
+
+Built with help from an AI assistant (Claude & Gemini), which wrote parts of the code and documentation.
+
 ## Data sources
 
 - [openFDA drug labeling](https://open.fda.gov/apis/drug/label/)
