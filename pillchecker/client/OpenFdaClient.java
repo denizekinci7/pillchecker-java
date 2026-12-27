@@ -53,7 +53,7 @@ public class OpenFdaClient {
                 .connectTimeout(Duration.ofSeconds(10))
                 .followRedirects(HttpClient.Redirect.NORMAL)
                 .build(),
-            Duration.ofSeconds(20)
+            Duration.ofSeconds(60)
         );
     }
 
@@ -72,7 +72,7 @@ public class OpenFdaClient {
             BASE_URL +
                 "?search=" +
                 URLEncoder.encode(query, StandardCharsets.UTF_8) +
-                "&limit=50"
+                "&limit=10"
         );
 
         HttpRequest request = HttpRequest.newBuilder(uri)
